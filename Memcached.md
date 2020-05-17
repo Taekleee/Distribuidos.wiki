@@ -7,5 +7,5 @@
 
 **Mac:** `pip install pymemcache` y `pip install pymemcache.client`
 
-**Ejecutar: **
+**Ejecutar:**
 `python memcached.py`
